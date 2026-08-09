@@ -1,0 +1,2389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<!-- MOBILE FIRST -->
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<meta name="theme-color" content="#09040a">
+
+<title>For My Boghu ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Serif+Display&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #080409;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ========================================
+   BACKGROUND
+======================================== */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -5;
+
+    background:
+        radial-gradient(
+            circle at 20% 10%,
+            rgba(255, 45, 110, .18),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            rgba(160, 40, 255, .12),
+            transparent 30%
+        );
+
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -4;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.15),
+            rgba(0,0,0,.35)
+        );
+
+    pointer-events: none;
+}
+
+section {
+    width: 100%;
+    min-height: 100svh;
+    padding: 75px 20px;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+.script {
+    font-family: 'Caveat', cursive;
+}
+
+.serif {
+    font-family: 'DM Serif Display', serif;
+}
+
+.pink {
+    color: #ff709b;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ========================================
+   FLOATING HEARTS
+======================================== */
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: rise linear forwards;
+    opacity: 0;
+}
+
+@keyframes rise {
+
+    10% {
+        opacity: .8;
+    }
+
+    100% {
+        transform:
+            translateY(-110vh)
+            translateX(var(--x))
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+/* ========================================
+   MUSIC
+======================================== */
+
+.music-button {
+
+    position: fixed;
+
+    right: 16px;
+    top: 16px;
+
+    width: 46px;
+    height: 46px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    background: rgba(20,10,20,.65);
+
+    backdrop-filter: blur(15px);
+
+    color: white;
+
+    font-size: 18px;
+
+    z-index: 999;
+
+    box-shadow:
+        0 5px 25px rgba(0,0,0,.3);
+}
+
+/* ========================================
+   HERO
+======================================== */
+
+.hero {
+
+    min-height: 100svh;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255,45,110,.12),
+            transparent 55%
+        );
+}
+
+.hero-small {
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    color: #c9aab7;
+
+    text-transform: uppercase;
+
+    margin-bottom: 30px;
+}
+
+.hero-title {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(
+        65px,
+        20vw,
+        115px
+    );
+
+    line-height: .85;
+
+    font-weight: 400;
+
+    margin: 0;
+}
+
+.hero-title span {
+    color: #ff608f;
+
+    text-shadow:
+        0 0 35px rgba(255,70,130,.35);
+}
+
+.hero-subtitle {
+
+    font-family: 'Caveat', cursive;
+
+    font-size: clamp(
+        25px,
+        7vw,
+        35px
+    );
+
+    color: #ead9df;
+
+    margin: 35px 0;
+}
+
+.start-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 16px 28px;
+
+    min-height: 52px;
+
+    border-radius: 100px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff477e,
+            #a832ff
+        );
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(255,50,120,.3);
+}
+
+.scroll-hint {
+
+    position: absolute;
+
+    bottom: 25px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #806b75;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    white-space: nowrap;
+}
+
+/* ========================================
+   SECTION TITLES
+======================================== */
+
+.section-title {
+
+    text-align: center;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(
+        38px,
+        10vw,
+        58px
+    );
+
+    font-weight: 400;
+
+    line-height: 1.05;
+
+    margin-bottom: 16px;
+}
+
+.section-description {
+
+    text-align: center;
+
+    color: #bba9b1;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin-bottom: 40px;
+}
+
+/* ========================================
+   LETTER
+======================================== */
+
+.letter-section {
+
+    background:
+        linear-gradient(
+            180deg,
+            #080409,
+            #12070d
+        );
+}
+
+.letter-card {
+
+    padding: 30px 22px;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.075),
+            rgba(255,255,255,.025)
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.09);
+
+    box-shadow:
+        0 25px 80px
+        rgba(0,0,0,.45);
+}
+
+.letter-intro {
+
+    font-family: 'Caveat', cursive;
+
+    color: #ff729c;
+
+    font-size: 28px;
+
+    margin-bottom: 22px;
+}
+
+.letter-card p {
+
+    color: #dfd0d6;
+
+    font-size: 14px;
+
+    line-height: 2;
+
+    margin-bottom: 18px;
+}
+
+.signature {
+
+    text-align: right;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 32px;
+
+    color: #ff719c;
+
+    margin-top: 28px;
+}
+
+/* ========================================
+   CAR MEMORY
+======================================== */
+
+.car-section {
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255,50,100,.09),
+            transparent 55%
+        );
+}
+
+.photo-frame {
+
+    width: 100%;
+
+    aspect-ratio: 4 / 5;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1d1118,
+            #0e080d
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.1);
+
+    box-shadow:
+        0 25px 70px
+        rgba(0,0,0,.5);
+
+    margin-bottom: 30px;
+}
+
+.photo-frame img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.photo-overlay {
+
+    position: absolute;
+
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+
+    padding: 12px 16px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(0,0,0,.5);
+
+    backdrop-filter:
+        blur(10px);
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 24px;
+}
+
+.car-text h3 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 38px;
+
+    font-weight: 400;
+
+    margin-bottom: 15px;
+}
+
+.car-text p {
+
+    color: #c4b2ba;
+
+    font-size: 14px;
+
+    line-height: 2;
+
+    margin-bottom: 18px;
+}
+
+.quote {
+
+    border-left:
+        3px solid #ff5d8b;
+
+    padding-left: 15px;
+
+    color: #ffb3c8;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 25px;
+
+    line-height: 1.4;
+}
+
+/* ========================================
+   PHOTO MEMORIES
+======================================== */
+
+.memory-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.memory-card {
+
+    background:
+        rgba(255,255,255,.035);
+
+    border:
+        1px solid
+        rgba(255,255,255,.08);
+
+    border-radius: 22px;
+
+    overflow: hidden;
+}
+
+.memory-card img {
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+}
+
+.memory-text {
+
+    padding: 20px;
+}
+
+.memory-text h3 {
+
+    font-family: 'Caveat', cursive;
+
+    color: #ff759f;
+
+    font-size: 29px;
+
+    margin-bottom: 5px;
+}
+
+.memory-text p {
+
+    color: #a9969f;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+}
+
+/* ========================================
+   LOVE NOTES
+======================================== */
+
+.notes {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 13px;
+}
+
+.note {
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    border:
+        1px solid
+        rgba(255,255,255,.08);
+
+    transition: .3s;
+}
+
+.note:active {
+
+    transform: scale(.98);
+
+    background:
+        rgba(255,70,130,.09);
+}
+
+.note-number {
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: #ff648f;
+}
+
+.note h3 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 21px;
+
+    margin: 8px 0;
+}
+
+.note p {
+
+    color: #aa99a0;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+/* ========================================
+   CHAT
+======================================== */
+
+.chat-section {
+
+    background:
+        linear-gradient(
+            180deg,
+            #0e060b,
+            #090409
+        );
+}
+
+.chat {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.chat-message {
+
+    max-width: 82%;
+
+    padding: 13px 16px;
+
+    border-radius: 18px;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+.boghu-message {
+
+    align-self: flex-start;
+
+    background:
+        #21141c;
+
+    border-bottom-left-radius: 5px;
+
+    color: #e6d7dd;
+}
+
+.bholu-message {
+
+    align-self: flex-end;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d52e64,
+            #9e2dd0
+        );
+
+    border-bottom-right-radius: 5px;
+}
+
+.chat-name {
+
+    display: block;
+
+    font-size: 9px;
+
+    opacity: .65;
+
+    margin-bottom: 4px;
+
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   GAME
+======================================== */
+
+.game-card {
+
+    padding: 30px 20px;
+
+    border-radius: 24px;
+
+    background:
+        rgba(255,255,255,.04);
+
+    border:
+        1px solid
+        rgba(255,255,255,.09);
+
+    text-align: center;
+}
+
+.question {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 25px;
+
+    line-height: 1.3;
+
+    margin-bottom: 25px;
+}
+
+.answers {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.answer {
+
+    width: 100%;
+
+    min-height: 50px;
+
+    border: 0;
+
+    border-radius: 50px;
+
+    color: white;
+
+    background:
+        rgba(255,255,255,.07);
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+}
+
+.answer:active {
+
+    background: #ff5487;
+
+    transform: scale(.98);
+}
+
+.game-result {
+
+    margin-top: 20px;
+
+    min-height: 30px;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 27px;
+
+    color: #ff789f;
+}
+
+/* ========================================
+   SECRET
+======================================== */
+
+.secret-section {
+
+    text-align: center;
+}
+
+.lock {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+.secret-input {
+
+    width: 100%;
+
+    height: 52px;
+
+    border-radius: 50px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+
+    background:
+        rgba(255,255,255,.05);
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    outline: none;
+
+    margin-bottom: 12px;
+}
+
+.secret-button {
+
+    width: 100%;
+
+    min-height: 52px;
+
+    border: 0;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff4c80,
+            #9e2cff
+        );
+
+    color: white;
+
+    font-size: 14px;
+}
+
+.secret-message {
+
+    display: none;
+
+    margin-top: 25px;
+
+    padding: 25px 20px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(255,60,120,.08);
+
+    border:
+        1px solid
+        rgba(255,80,140,.15);
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 27px;
+
+    line-height: 1.5;
+
+    color: #f1dce3;
+}
+
+/* ========================================
+   CAKE
+======================================== */
+
+.cake-section {
+
+    text-align: center;
+}
+
+.cake {
+
+    width: 190px;
+
+    margin:
+        55px auto 35px;
+
+    position: relative;
+}
+
+.candle {
+
+    width: 10px;
+
+    height: 60px;
+
+    background:
+        linear-gradient(
+            #fff,
+            #ff6d9c
+        );
+
+    margin: auto;
+
+    border-radius: 6px;
+
+    position: relative;
+}
+
+.flame {
+
+    width: 20px;
+
+    height: 27px;
+
+    position: absolute;
+
+    top: -25px;
+
+    left: -5px;
+
+    background: #ffd45a;
+
+    border-radius:
+        50% 50% 50% 10%;
+
+    transform: rotate(45deg);
+
+    box-shadow:
+        0 0 30px #ffb300;
+
+    animation:
+        flame .5s infinite alternate;
+}
+
+@keyframes flame {
+
+    from {
+        transform:
+            rotate(40deg)
+            scale(1);
+    }
+
+    to {
+        transform:
+            rotate(50deg)
+            scale(.8);
+    }
+}
+
+.cake-body {
+
+    height: 90px;
+
+    border-radius:
+        14px
+        14px
+        25px
+        25px;
+
+    background:
+        linear-gradient(
+            #ff7da4,
+            #bd2d63
+        );
+
+    box-shadow:
+        inset 0 -20px 30px
+        rgba(0,0,0,.2);
+}
+
+.plate {
+
+    width: 230px;
+
+    height: 15px;
+
+    margin-left: -20px;
+
+    border-radius: 50%;
+
+    background: #ddd;
+}
+
+.blow-button {
+
+    min-height: 52px;
+
+    padding: 0 25px;
+
+    border: 0;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff4c80,
+            #a32eff
+        );
+
+    color: white;
+
+    font-size: 13px;
+}
+
+.cake-message {
+
+    display: none;
+
+    margin-top: 25px;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 39px;
+
+    color: #ff759f;
+}
+
+/* ========================================
+   FINAL
+======================================== */
+
+.final-section {
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #351020,
+            #090409 65%
+        );
+}
+
+.final-heart {
+
+    font-size: 70px;
+
+    animation:
+        heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%,100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.final-title {
+
+    font-family:
+        'DM Serif Display',
+        serif;
+
+    font-size:
+        clamp(
+            45px,
+            13vw,
+            70px
+        );
+
+    line-height: 1;
+
+    margin: 25px 0;
+}
+
+.final-text {
+
+    color: #cbbac2;
+
+    font-size: 14px;
+
+    line-height: 2;
+
+    max-width: 500px;
+
+    margin: auto;
+}
+
+.final-sign {
+
+    font-family: 'Caveat', cursive;
+
+    color: #ff709b;
+
+    font-size: 36px;
+
+    margin-top: 30px;
+}
+
+/* ========================================
+   CONFETTI
+======================================== */
+
+.confetti {
+
+    position: fixed;
+
+    top: -20px;
+
+    width: 7px;
+
+    height: 12px;
+
+    z-index: 9999;
+
+    animation:
+        confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+    }
+}
+
+/* ========================================
+   SMALL PHONE FIXES
+======================================== */
+
+@media (max-width: 360px) {
+
+    section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .letter-card {
+        padding: 25px 18px;
+    }
+
+    .hero-title {
+        font-size: 62px;
+    }
+
+    .cake {
+        transform: scale(.9);
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- ========================================
+     FLOATING HEARTS
+======================================== -->
+
+<div id="hearts"></div>
+
+
+<!-- ========================================
+     MUSIC BUTTON
+======================================== -->
+
+<button
+    class="music-button"
+    id="musicButton"
+    onclick="toggleMusic()">
+
+    🎵
+
+</button>
+
+
+<!--
+================================================
+MUSIC
+
+Put your song in the same folder as this file.
+
+Rename it:
+
+love-song.mp3
+
+================================================
+-->
+
+<audio id="music" loop>
+    <source src="love-song.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- ========================================
+     HERO
+======================================== -->
+
+<section class="hero">
+
+    <div class="container center">
+
+        <div class="hero-small">
+            A little surprise from your Bholu
+        </div>
+
+        <h1 class="hero-title">
+            For
+            <span>Boghu</span>
+        </h1>
+
+        <div class="hero-subtitle">
+
+            “Made with love,
+            memories & a little bit of Bholu.” ❤️
+
+        </div>
+
+        <a
+            href="#letter"
+            class="start-button">
+
+            Open Your Surprise 💌
+
+        </a>
+
+    </div>
+
+    <div class="scroll-hint">
+        SCROLL DOWN ↓
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     LETTER
+======================================== -->
+
+<section
+    class="letter-section"
+    id="letter">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Dear
+            <span class="pink">
+                Boghu...
+            </span>
+        </h2>
+
+        <p class="section-description">
+            I wanted to give you something
+            that wasn't just a birthday wish.
+        </p>
+
+        <div class="letter-card">
+
+            <div class="letter-intro">
+                To my favorite girl,
+            </div>
+
+            <p>
+                Happy Birthday, Boghu. ❤️
+            </p>
+
+            <p>
+                I don't think a webpage can ever
+                properly explain what you mean to me,
+                but I still wanted to try.
+            </p>
+
+            <p>
+                Because sometimes the smallest moments
+                become the memories we keep closest
+                to our hearts.
+            </p>
+
+            <p>
+                And some of my favorite moments are
+                simply the ones where it was just you
+                and me.
+            </p>
+
+            <p>
+                Especially those moments in our car.
+                Talking about random things.
+                Laughing at stupid things.
+                Listening to music.
+                Sitting together without needing
+                anything else.
+            </p>
+
+            <p>
+                Maybe to somebody else they were
+                ordinary moments.
+            </p>
+
+            <p>
+                But to me...
+                they were ours.
+            </p>
+
+            <p>
+                I hope this birthday brings you
+                everything beautiful you deserve.
+            </p>
+
+            <p>
+                And I hope we keep collecting
+                little moments together —
+                the kind that one day we'll look back
+                at and smile.
+            </p>
+
+            <p>
+                Thank you for being my Boghu.
+            </p>
+
+            <div class="signature">
+                — Your Bholu ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     CAR MEMORY
+======================================== -->
+
+<section class="car-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Our Little
+            <span class="pink">
+                Universe
+            </span>
+            🚗
+        </h2>
+
+        <p class="section-description">
+            Sometimes a place becomes special
+            because of the person sitting beside you.
+        </p>
+
+
+        <div class="photo-frame">
+
+            <!--
+            =====================================
+            CHANGE THIS IMAGE
+            =====================================
+
+            Replace:
+
+            YOUR_CAR_PHOTO.jpg
+
+            with your actual photo.
+            -->
+
+            <img
+                src="YOUR_CAR_PHOTO.jpg"
+                alt="Our car memory">
+
+            <div class="photo-overlay">
+                Just you & me. ❤️
+            </div>
+
+        </div>
+
+
+        <div class="car-text">
+
+            <h3>
+                Our car rides.
+            </h3>
+
+            <p>
+                I don't know how a car became one
+                of the places where so many of
+                my favorite memories happened.
+            </p>
+
+            <p>
+                Maybe it wasn't the car.
+            </p>
+
+            <p>
+                Maybe it was simply because
+                you were sitting next to me.
+            </p>
+
+            <div class="quote">
+                “I'd happily take the long way home
+                if you're sitting beside me.”
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     MEMORY GALLERY
+======================================== -->
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Little Pieces
+            <span class="pink">
+                of Us
+            </span>
+        </h2>
+
+        <p class="section-description">
+            Replace these with your favorite
+            photos together.
+        </p>
+
+
+        <div class="memory-list">
+
+
+            <!-- MEMORY 1 -->
+
+            <div class="memory-card">
+
+                <img
+                    src="YOUR_IMAGE_1.jpg"
+                    alt="Memory">
+
+                <div class="memory-text">
+
+                    <h3>
+                        One of my favorites.
+                    </h3>
+
+                    <p>
+                        Some memories don't need
+                        a long explanation.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMORY 2 -->
+
+            <div class="memory-card">
+
+                <img
+                    src="YOUR_IMAGE_2.jpg"
+                    alt="Memory">
+
+                <div class="memory-text">
+
+                    <h3>
+                        That smile.
+                    </h3>
+
+                    <p>
+                        The one that can make
+                        my entire mood change.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMORY 3 -->
+
+            <div class="memory-card">
+
+                <img
+                    src="YOUR_IMAGE_3.jpg"
+                    alt="Memory">
+
+                <div class="memory-text">
+
+                    <h3>
+                        Us being us.
+                    </h3>
+
+                    <p>
+                        No perfect plans.
+                        No perfect moments.
+                        Just us.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMORY 4 -->
+
+            <div class="memory-card">
+
+                <img
+                    src="YOUR_IMAGE_4.jpg"
+                    alt="Memory">
+
+                <div class="memory-text">
+
+                    <h3>
+                        Another little memory.
+                    </h3>
+
+                    <p>
+                        One I'd happily relive.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     LOVE NOTES
+======================================== -->
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Things I Love
+            <span class="pink">
+                About You
+            </span>
+        </h2>
+
+        <p class="section-description">
+            And yes...
+            I could keep going forever.
+        </p>
+
+
+        <div class="notes">
+
+
+            <div class="note">
+
+                <div class="note-number">
+                    01
+                </div>
+
+                <h3>
+                    Your smile.
+                </h3>
+
+                <p>
+                    It has an unfair amount of power
+                    over me.
+                </p>
+
+            </div>
+
+
+            <div class="note">
+
+                <div class="note-number">
+                    02
+                </div>
+
+                <h3>
+                    Your weird side.
+                </h3>
+
+                <p>
+                    Because somehow your weirdness
+                    became one of my favorite things.
+                </p>
+
+            </div>
+
+
+            <div class="note">
+
+                <div class="note-number">
+                    03
+                </div>
+
+                <h3>
+                    The little things.
+                </h3>
+
+                <p>
+                    Things you probably don't even
+                    realize I notice.
+                </p>
+
+            </div>
+
+
+            <div class="note">
+
+                <div class="note-number">
+                    04
+                </div>
+
+                <h3>
+                    The way you make me feel.
+                </h3>
+
+                <p>
+                    Somehow being around you
+                    makes ordinary moments feel special.
+                </p>
+
+            </div>
+
+
+            <div class="note">
+
+                <div class="note-number">
+                    ∞
+                </div>
+
+                <h3>
+                    Because you're Boghu.
+                </h3>
+
+                <p>
+                    Honestly, I don't think I need
+                    another reason. ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     CHAT MEMORY
+======================================== -->
+
+<section class="chat-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            A Little
+            <span class="pink">
+                Conversation
+            </span>
+            💬
+        </h2>
+
+        <p class="section-description">
+            Because our random conversations
+            deserve their own little corner.
+        </p>
+
+
+        <div class="chat">
+
+
+            <div class="chat-message boghu-message">
+
+                <span class="chat-name">
+                    BOGHU
+                </span>
+
+                Bholuuuu 😭
+
+            </div>
+
+
+            <div class="chat-message bholu-message">
+
+                <span class="chat-name">
+                    BHOLU
+                </span>
+
+                What happened now? 😂
+
+            </div>
+
+
+            <div class="chat-message boghu-message">
+
+                <span class="chat-name">
+                    BOGHU
+                </span>
+
+                Nothingggg 🙄
+
+            </div>
+
+
+            <div class="chat-message bholu-message">
+
+                <span class="chat-name">
+                    BHOLU
+                </span>
+
+                I know that “nothing” means something. 😂
+
+            </div>
+
+
+            <div class="chat-message boghu-message">
+
+                <span class="chat-name">
+                    BOGHU
+                </span>
+
+                I love you. ❤️
+
+            </div>
+
+
+            <div class="chat-message bholu-message">
+
+                <span class="chat-name">
+                    BHOLU
+                </span>
+
+                Okay fine... you win. ❤️
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     LOVE QUIZ
+======================================== -->
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            One Tiny
+            <span class="pink">
+                Quiz
+            </span>
+            😌
+        </h2>
+
+        <p class="section-description">
+            Let's test Boghu's knowledge.
+        </p>
+
+
+        <div class="game-card">
+
+            <div class="question">
+
+                Who is Bholu's
+                favorite person?
+
+            </div>
+
+
+            <div class="answers">
+
+                <button
+                    class="answer"
+                    onclick="wrongAnswer()">
+
+                    Batman 🦇
+
+                </button>
+
+
+                <button
+                    class="answer"
+                    onclick="correctAnswer()">
+
+                    Boghu ❤️
+
+                </button>
+
+
+                <button
+                    class="answer"
+                    onclick="wrongAnswer()">
+
+                    Someone else 😏
+
+                </button>
+
+            </div>
+
+
+            <div
+                class="game-result"
+                id="gameResult">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SECRET MESSAGE
+======================================== -->
+
+<section class="secret-section">
+
+    <div class="container">
+
+        <div class="lock">
+            🔐
+        </div>
+
+        <h2 class="section-title">
+
+            A Secret
+            <span class="pink">
+                For You
+            </span>
+
+        </h2>
+
+        <p class="section-description">
+
+            There's something here
+            that only Boghu should read.
+
+            <br>
+
+            Hint:
+            <strong>
+                What does Bholu call you?
+            </strong>
+
+        </p>
+
+
+        <input
+            class="secret-input"
+            id="secretInput"
+            placeholder="Enter the secret..."
+            autocomplete="off">
+
+
+        <button
+            class="secret-button"
+            onclick="unlockSecret()">
+
+            Unlock My Message ❤️
+
+        </button>
+
+
+        <div
+            class="secret-message"
+            id="secretMessage">
+
+            Boghu...
+
+            <br><br>
+
+            If you ever wonder
+            how much you mean to me,
+            remember this:
+
+            <br><br>
+
+            You aren't just someone
+            I love.
+
+            <br>
+
+            You're someone who became
+            a beautiful part of my life.
+
+            <br><br>
+
+            And if I had to choose again...
+
+            <br><br>
+
+            I'd still choose you.
+
+            <br>
+
+            Every single time.
+
+            ❤️
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     CAKE
+======================================== -->
+
+<section class="cake-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+
+            Make A
+            <span class="pink">
+                Wish
+            </span>
+            🎂
+
+        </h2>
+
+        <p class="section-description">
+
+            Close your eyes.
+
+            <br>
+
+            Make a wish.
+
+            <br>
+
+            Then let your Bholu handle the rest. ❤️
+
+        </p>
+
+
+        <div class="cake">
+
+            <div class="candle">
+
+                <div
+                    class="flame"
+                    id="flame">
+
+                </div>
+
+            </div>
+
+
+            <div class="cake-body"></div>
+
+            <div class="plate"></div>
+
+        </div>
+
+
+        <button
+            class="blow-button"
+            onclick="blowCandle()">
+
+            Blow The Candle 🕯️
+
+        </button>
+
+
+        <div
+            class="cake-message"
+            id="cakeMessage">
+
+            Happy Birthday,
+            My Boghu! 🎂❤️
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FINAL MESSAGE
+======================================== -->
+
+<section class="final-section">
+
+    <div class="container center">
+
+        <div class="final-heart">
+            ❤️
+        </div>
+
+
+        <h2 class="final-title">
+
+            Happy Birthday,
+
+            <br>
+
+            <span class="pink">
+                Boghu.
+            </span>
+
+        </h2>
+
+
+        <p class="final-text">
+
+            Today is your special day.
+
+            <br><br>
+
+            But somehow,
+            I feel like I'm the lucky one.
+
+            <br><br>
+
+            Lucky that I met you.
+
+            Lucky that I get to know you.
+
+            Lucky that I get to make
+            stupid memories with you.
+
+            Lucky that I can call you
+            my Boghu.
+
+            <br><br>
+
+            Here's to more car rides.
+
+            <br>
+
+            More random conversations.
+
+            <br>
+
+            More laughter.
+
+            <br>
+
+            More stupid moments.
+
+            <br>
+
+            More photographs.
+
+            <br>
+
+            More memories.
+
+            <br><br>
+
+            And hopefully...
+
+            <br>
+
+            many, many more chapters
+            of <strong>us.</strong>
+
+        </p>
+
+
+        <div class="final-sign">
+
+            Forever your Bholu 🫶
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script>
+
+/* ========================================
+   FLOATING HEARTS
+======================================== */
+
+const heartContainer =
+    document.getElementById("hearts");
+
+const heartSymbols = [
+    "❤️",
+    "💗",
+    "💕",
+    "♡",
+    "✨"
+];
+
+function createHeart() {
+
+    const heart =
+        document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+        heartSymbols[
+            Math.floor(
+                Math.random() *
+                heartSymbols.length
+            )
+        ];
+
+    heart.style.left =
+        Math.random() * 100 + "%";
+
+    heart.style.fontSize =
+        (10 + Math.random() * 15) + "px";
+
+    heart.style.animationDuration =
+        (6 + Math.random() * 6) + "s";
+
+    heart.style.setProperty(
+        "--x",
+        (Math.random() * 100 - 50) + "px"
+    );
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(
+        () => heart.remove(),
+        13000
+    );
+}
+
+setInterval(createHeart, 700);
+
+
+/* ========================================
+   MUSIC
+======================================== */
+
+const music =
+    document.getElementById("music");
+
+const musicButton =
+    document.getElementById("musicButton");
+
+let musicPlaying = false;
+
+function toggleMusic() {
+
+    if (!musicPlaying) {
+
+        music.play()
+            .then(() => {
+
+                musicPlaying = true;
+
+                musicButton.innerHTML = "🔊";
+
+            })
+            .catch(() => {
+
+                alert(
+                    "Tap the music button again to start the song ❤️"
+                );
+
+            });
+
+    } else {
+
+        music.pause();
+
+        musicPlaying = false;
+
+        musicButton.innerHTML = "🎵";
+    }
+}
+
+
+/* ========================================
+   QUIZ
+======================================== */
+
+function correctAnswer() {
+
+    const result =
+        document.getElementById("gameResult");
+
+    result.innerHTML =
+        "Obviously! 😌❤️ You got it right.";
+
+    createConfetti();
+}
+
+
+function wrongAnswer() {
+
+    const result =
+        document.getElementById("gameResult");
+
+    result.innerHTML =
+        "Wrong! 😂 Try again, Boghu.";
+
+}
+
+
+/* ========================================
+   SECRET MESSAGE
+======================================== */
+
+function unlockSecret() {
+
+    const input =
+        document
+        .getElementById("secretInput")
+        .value
+        .trim()
+        .toLowerCase();
+
+    const message =
+        document.getElementById("secretMessage");
+
+
+    if (
+        input === "boghu" ||
+        input === "bholu"
+    ) {
+
+        message.style.display =
+            "block";
+
+        createConfetti();
+
+        setTimeout(() => {
+
+            message.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+        }, 200);
+
+    } else {
+
+        alert(
+            "Hmmmm... that's not it, Boghu 😏❤️"
+        );
+
+    }
+}
+
+
+/* ========================================
+   CAKE
+======================================== */
+
+function blowCandle() {
+
+    document
+        .getElementById("flame")
+        .style.display = "none";
+
+
+    document
+        .getElementById("cakeMessage")
+        .style.display = "block";
+
+
+    createConfetti();
+
+}
+
+
+/* ========================================
+   CONFETTI
+======================================== */
+
+function createConfetti() {
+
+    const colors = [
+        "#ff477e",
+        "#ffb3c7",
+        "#ffffff",
+        "#b84cff",
+        "#ffd166"
+    ];
+
+
+    for (
+        let i = 0;
+        i < 80;
+        i++
+    ) {
+
+        const piece =
+            document.createElement("div");
+
+        piece.className =
+            "confetti";
+
+        piece.style.left =
+            Math.random() * 100 + "vw";
+
+        piece.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+        piece.style.animationDuration =
+            (2 + Math.random() * 2) + "s";
+
+        document.body.appendChild(piece);
+
+
+        setTimeout(
+            () => piece.remove(),
+            4500
+        );
+    }
+}
+
+
+/* ========================================
+   FIRST LOAD
+======================================== */
+
+window.addEventListener(
+    "load",
+    () => {
+
+        for (
+            let i = 0;
+            i < 15;
+            i++
+        ) {
+
+            setTimeout(
+                createHeart,
+                i * 150
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>
